@@ -20,8 +20,18 @@ public interface IPlatoRepository extends JpaRepository<Plato, Long> {
         FROM UnidadDeVenta u
         JOIN u.lstPlatos p
         WHERE u.responsable.usuario.username = :username
+            AND (:unidadId IS NULL OR u.id = :unidadId)
+            AND (:nombre IS NULL OR LOCATE(LOWER(:nombre), LOWER(p.nombre)) > 0)
+            AND (:precioMaximo IS NULL OR p.precioVenta <= :precioMaximo)
         ORDER BY u.nombreComercial, p.nombre, p.idPlato
         """)
-    List<PlatoListadoDTO> listarPorResponsable(
-            @Param("username") String username);
+    List<PlatoListadoDTO> buscarPorResponsable(
+            @Param("username") String username,
+            @Param("unidadId") Long unidadId,
+            @Param("nombre") String nombre,
+            @Param("precioMaximo") Double precioMaximo);
+
+    default List<PlatoListadoDTO> listarPorResponsable(String username) {
+        return buscarPorResponsable(username, null, null, null);
+    }
 }
