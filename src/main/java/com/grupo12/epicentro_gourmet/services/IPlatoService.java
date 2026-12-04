@@ -10,5 +10,6 @@ public interface IPlatoService {
 
     List<PlatoListadoDTO> listarPorResponsable(String usernameResponsable);
 
+    List<PlatoListadoDTO> buscarPorResponsable(String usernameResponsable, Long unidadId, String nombre, Double precioMaximo);
     
 }
