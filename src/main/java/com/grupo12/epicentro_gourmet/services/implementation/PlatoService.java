@@ -88,4 +88,16 @@ public class PlatoService implements IPlatoService {
         return repository.listarPorResponsable(usernameResponsable);
     }
 
+    @Override
+    @Transactional(readOnly = true)
+    public List<PlatoListadoDTO> buscarPorResponsable(String usernameResponsable, Long unidadId, String nombre, Double precioMaximo) {
+
+        if (usernameResponsable == null || usernameResponsable.isBlank()) {
+            throw new IllegalArgumentException("No se pudo identificar al responsable");
+        }
+
+        String nombreBuscado = nombre == null ? null : nombre.trim();
+        return repository.buscarPorResponsable(usernameResponsable, unidadId, nombreBuscado, precioMaximo);
+    }
+
 }
