@@ -76,34 +76,6 @@ Organizar un festival gastronómico implica coordinar muchas partes a la vez: qu
 
 ---
 
-## ApiRest
-
-La API REST se desarrolló en la rama `api-rest`. Cada endpoint se integró mediante su propio Pull Request, mergeado a esa rama.
-
-Documentación interactiva (Swagger UI): `http://localhost:8080/swagger-ui.html`
-
-### Cajeros
-
-| Endpoint | Descripción | Responsable | Pull Request |
-|---|---|---|---|
-| `POST /api/cajeros` | Alta de cajero (DNI único, mayor de edad, unidad opcional) | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-| `GET /api/cajeros` | Listado con filtros: `unidadId`, `turno`, `activo`, `festivalId` | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-| `GET /api/cajeros/{id}` | Detalle de un cajero, con sueldo estimado por festival | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-| `PUT /api/cajeros/{id}` | Modifica email, turno y unidad asignada | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-| `PATCH /api/cajeros/{id}/baja` | Baja lógica | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-| `PATCH /api/cajeros/{id}/reactivar` | Reactivación | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-| `GET /api/cajeros/{id}/cierres` | Historial de cierres de caja | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
-
-### Otros recursos
-
-| Recurso | Endpoint base | Responsable | Pull Request |
-|---|---|---|---|
-| Cocineros | `/api/cocineros` | _completar_ | _link al PR_ |
-| Festivales | `/api/festivales` | _completar_ | _link al PR_ |
-| Pedidos | `/api/pedidos` | _completar_ | _link al PR_ |
-| Platos | `/api/platos` | _completar_ | _link al PR_ |
-| Unidades de venta | `/api/unidades` | _completar_ | _link al PR_ |
-
 ### Manejo de errores
 
 | Código | Cuándo |
