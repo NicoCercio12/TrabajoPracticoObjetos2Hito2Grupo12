@@ -82,6 +82,13 @@ La API REST se desarrolló en la rama `api-rest`. Cada endpoint se integró medi
 
 Documentación interactiva (Swagger UI): `http://localhost:8080/swagger-ui.html`
 
+### Festivales
+
+| Endpoint | Descripción | Responsable | Pull Request |
+|---|---|---|---|
+| `POST /api/festivales` | Alta de festival temático (nombre, temporada, fecha de inicio y fin) | Lucas La Rosa | [PR #33](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/33) |
+| `GET /api/festivales` | Búsqueda con filtros opcionales: `nombre`, `temporada`, `fechaDesde` | Lucas La Rosa | [PR #33](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/33) |
+
 ### Cajeros
 
 | Endpoint | Descripción | Responsable | Pull Request |
@@ -94,15 +101,31 @@ Documentación interactiva (Swagger UI): `http://localhost:8080/swagger-ui.html`
 | `PATCH /api/cajeros/{id}/reactivar` | Reactivación | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
 | `GET /api/cajeros/{id}/cierres` | Historial de cierres de caja | Nicolás Cerciosimo | [PR #41](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/41) |
 
-### Otros recursos
+### Cocineros
 
-| Recurso | Endpoint base | Responsable | Pull Request |
+| Endpoint | Descripción | Responsable | Pull Request |
 |---|---|---|---|
-| Cocineros | `/api/cocineros` | _completar_ | _link al PR_ |
-| Festivales | `/api/festivales` | _completar_ | _link al PR_ |
-| Pedidos | `/api/pedidos` | _completar_ | _link al PR_ |
+| `POST /api/cocineros` | Alta de cocinero (DNI único, mayoría de edad, unidad de venta y sueldo opcional por festival) | Ariel Contreras | [PR #37](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/37) |
+| `GET /api/cocineros` | Listado con filtros: `unidadId`, `rolCocina`, `activo`, `festivalId` (sueldo estimado opcional) | Ariel Contreras | [PR #37](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/37) |
+
+### Pedidos
+
+| Endpoint | Descripción | Responsable | Pull Request |
+|---|---|---|---|
+| `POST /api/pedidos` | Alta de pedido asociado a festival, unidad de venta e ítems de platos | Ariel Contreras | [PR #36](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/36) |
+| `GET /api/pedidos` | Búsqueda con filtros: `festivalId`, `unidadId`, `fechaDesde`, `fechaHasta` | Ariel Contreras | [PR #36](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/36) |
+| `PUT /api/pedidos/{idPedido}` | Modifica fecha, festival, unidad de venta o ítems de un pedido | Ariel Contreras | [PR #36](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/36) |
+| `DELETE /api/pedidos/{idPedido}` | Elimina un pedido y sus ítems asociados | Ariel Contreras | [PR #36](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/36) |
+
+
 | Platos | `/api/platos` | _completar_ | _link al PR_ |
-| Unidades de venta | `/api/unidades` | _completar_ | _link al PR_ |
+
+### Unidades de venta
+
+| Endpoint | Descripción | Responsable | Pull Request |
+|---|---|---|---|
+| `PUT /api/unidadDeVenta` | Modifica el precio/costo de un plato dentro de una unidad de venta (`codigoUnico`, `nombrePlato`, `precioPlato`) | Lucas La Rosa | [PR #34](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/34) |
+| `GET /api/unidadDeVenta` | Consulta empleados con antigüedad superior a un valor dado, filtrando por `codigoUnico`, `antiguedad` y `estado` (`ACTIVO`, `INACTIVO`, `AMBOS`) | Lucas La Rosa | [PR #35](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/35) |
 
 ### Manejo de errores
 
