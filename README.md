@@ -87,7 +87,7 @@ Documentación interactiva (Swagger UI): `http://localhost:8080/swagger-ui.html`
 | Endpoint | Descripción | Responsable | Pull Request |
 |---|---|---|---|
 | `POST /api/festivales` | Alta de festival temático (nombre, temporada, fecha de inicio y fin) | Lucas La Rosa | [PR #33](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/33) |
-| `GET /api/festivales` | Búsqueda con filtros opcionales: `nombre`, `temporada`, `fechaDesde` | Lucas La Rosa | [PR #33](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/33) |
+| `GET /api/festivales` | Búsqueda con filtros: `nombre`, `temporada`, `fechaDesde` | Lucas La Rosa | [PR #33](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/33) |
 
 ### Cajeros
 
