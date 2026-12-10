@@ -118,7 +118,12 @@ Documentación interactiva (Swagger UI): `http://localhost:8080/swagger-ui.html`
 | `DELETE /api/pedidos/{idPedido}` | Elimina un pedido y sus ítems asociados | Ariel Contreras | [PR #36](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/36) |
 
 
-| Platos | `/api/platos` | _completar_ | _link al PR_ |
+### Platos
+
+| Endpoint | Descripción | Responsable | Pull Request |
+|---|---|---|---|
+| `POST /api/platos` | Registra un plato en el menú de una unidad del responsable, con nombre, precio de venta y costo de producción. | Matías Funes | [PR #38](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/38) |
+| `GET /api/platos` | Busca platos por unidad de venta (`unidadId`), nombre parcial (`nombre`) y precio máximo inclusivo (`precioMaximo`). | Matías Funes | [PR #38](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/38) |
 
 ### Unidades de venta
 
