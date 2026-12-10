@@ -129,7 +129,7 @@ Documentación interactiva (Swagger UI): `http://localhost:8080/swagger-ui.html`
 
 | Endpoint | Descripción | Responsable | Pull Request |
 |---|---|---|---|
-| `PUT /api/unidadDeVenta` | Modifica el precio/costo de un plato dentro de una unidad de venta (`codigoUnico`, `nombrePlato`, `precioPlato`) | Lucas La Rosa | [PR #34](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/34) |
+| `PUT /api/unidadDeVenta` | Modifica el costo de produccion de un plato dentro de una unidad de venta (`codigoUnico`, `nombrePlato`, `precioPlato`) | Lucas La Rosa | [PR #34](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/34) |
 | `GET /api/unidadDeVenta` | Consulta empleados con antigüedad superior a un valor dado, filtrando por `codigoUnico`, `antiguedad` y `estado` (`ACTIVO`, `INACTIVO`, `AMBOS`) | Lucas La Rosa | [PR #35](https://github.com/NicoCercio12/TrabajoPracticoObjetos2Hito2Grupo12/pull/35) |
 
 ### Manejo de errores
